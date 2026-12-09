@@ -1,0 +1,9 @@
+# Packed extensions and their signing keys
+*.crx
+*.pem
+*.zip
+
+# OS / tooling
+.DS_Store
+Thumbs.db
+__pycache__/
